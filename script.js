@@ -176,9 +176,21 @@
           catLinks.forEach((c) => c.classList.toggle('active', c === el));
           filterByCategory(cat);
         });
-      });
     }
+// Handle KARUJUICE1 category routes
+function handleCategoryRoute() {
+  const match = window.location.hash.match(/^#\/cat\/(.+)$/i);
+
+  if (match) {
+    const category = decodeURIComponent(match[1]).toLowerCase();
+    filterByCategory(category);
+  } else if (window.location.hash === '#/') {
+    filterByCategory('all');
   }
+}
+
+window.addEventListener('hashchange', handleCategoryRoute);
+handleCategoryRoute();  }
 
   /* =========================================================
      3. Dynamic article display
