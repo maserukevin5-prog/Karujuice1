@@ -540,7 +540,7 @@ function initNewsletter() {
 }
   function initFooterYear() {
     $$('#year, .current-year').forEach((el) => { el.textContent = new Date().getFullYear(); });
- function initTodayDate() {
+ function initTodayDate(safely('today date', initTodayDate); {
   const today = $('#today');
   if (today) {
     today.textContent = new Date().toLocaleDateString('en-KE', {
