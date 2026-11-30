@@ -482,7 +482,26 @@
       window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
     });
   }
+function initNewsletter() {
+  const form = $('#newsletter');
+  const email = $('#newsletterEmail');
+  const message = $('#nlMsg');
 
+  if (!form || !email || !message) return;
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    if (!email.checkValidity()) {
+      email.reportValidity();
+      return;
+    }
+
+    message.textContent =
+      'Thanks for your interest! Newsletter subscriptions are not connected yet.';
+    form.reset();
+  });
+}
   function initFooterYear() {
     $$('#year, .current-year').forEach((el) => { el.textContent = new Date().getFullYear(); });
   }
