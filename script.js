@@ -507,7 +507,15 @@ function initNewsletter() {
   }
 
   /* ---------- Boot ---------- */
-  function init() {
+  function init() function init() {
+    safely('mobile nav', initMobileNav);
+    safely('navigation', initNavigation);
+    safely('dynamic articles', initDynamicArticles);
+    safely('search', initSearch);
+    safely('ticker', initTicker);
+    safely('back to top', initBackToTop);
+    safely('footer year', initFooterYear);
+} {
     safely('mobile nav', initMobileNav);
     safely('navigation', initNavigation);
     safely('dynamic articles', initDynamicArticles);
