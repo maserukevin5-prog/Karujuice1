@@ -44,7 +44,7 @@
     searchToggle: ['#searchBtn', '.search-toggle', '#search-toggle', '.search-btn', '#search-btn'],
     articleContainer: ['#app','#articles', '#news-container', '#articles-container', '#news-grid', '.articles-grid', '.news-grid', '.articles', '.news-container', '.article-grid', '#latest-news', '.latest-news'],
     article: ['.article', '.article-card', '.news-card', '.news-item', '.post', '.story', '.card', 'article'],
-    ticker: ['#tickerMove', '#ticker', '.ticker', '#breaking-news', '.breaking-news', '.news-ticker', '#news-ticker', '.ticker-wrap', '.ticker-container']  };
+    ticker: ['#ticker', '.ticker', '#breaking-news', '.breaking-news', '.news-ticker', '#news-ticker', '.ticker-wrap', '.ticker-container']  };
   const ARTICLE_SELECTOR = SEL.article.join(',');
 
   /* ---------- Sample data (used only when the article container is empty) ---------- */
