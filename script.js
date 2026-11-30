@@ -456,8 +456,7 @@
      6. Smooth interactions (back-to-top, ripple-free polish)
      ========================================================= */
   function initBackToTop() {
-    let btn = $('#back-to-top, .back-to-top');
-    if (!btn) {
+    let btn = $('#toTop, #back-to-top, .back-to-top'); {
       btn = document.createElement('button');
       btn.id = 'back-to-top';
       btn.type = 'button';
