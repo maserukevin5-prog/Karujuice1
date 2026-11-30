@@ -540,7 +540,17 @@ function initNewsletter() {
 }
   function initFooterYear() {
     $$('#year, .current-year').forEach((el) => { el.textContent = new Date().getFullYear(); });
+ function initTodayDate() {
+  const today = $('#today');
+  if (today) {
+    today.textContent = new Date().toLocaleDateString('en-KE', {
+      weekday: 'long',
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric'
+    });
   }
+ }
 
   /* ---------- Boot ---------- */
   function init() function init() {
