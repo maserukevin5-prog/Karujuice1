@@ -167,14 +167,38 @@
     }
 
     // Category filtering via data-category links
-    const catLinks = $$('[data-category]').filter((el) => el.tagName === 'A' || el.tagName === 'BUTTON');
-    if (catLinks.length) {
-      catLinks.forEach((el) => {
-        el.addEventListener('click', (e) => {
-          e.preventDefault();
-          const cat = (el.getAttribute('data-category') || 'all').toLowerCase();
-          catLinks.forEach((c) => c.classList.toggle('active', c === el));
-          filterByCategory(cat);
+    const catLinks = $$('[
+// Category filtering via data-category links
+const catLinks = $$('[data-category]').filter(
+  (el) => el.tagName === 'A' || el.tagName === 'BUTTON'
+);
+
+if (catLinks.length) {
+  catLinks.forEach((el) => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const cat = (el.getAttribute('data-category') || 'all').toLowerCase();
+      catLinks.forEach((c) => c.classList.toggle('active', c === el));
+      filterByCategory(cat);
+    });
+  });
+}
+
+// Handle KARUJUICE1 category routes
+function handleCategoryRoute() {
+  const match = window.location.hash.match(/^#\/cat\/(.+)$/i);
+
+  if (match) {
+    const category = decodeURIComponent(match[1]).toLowerCase();
+    filterByCategory(category);
+  } else if (window.location.hash === '#/' || !window.location.hash) {
+    filterByCategory('all');
+  }
+}
+
+window.addEventListener('hashchange', handleCategoryRoute);
+handleCategoryRoute();
+
         });
     }
 // Handle KARUJUICE1 category routes
