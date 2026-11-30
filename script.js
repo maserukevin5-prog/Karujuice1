@@ -37,7 +37,7 @@
   /* ---------- Selector candidates ---------- */
   const SEL = {
     header: ['header', '.header', '#header', '.site-header'],
-    navToggle: ['.menu-toggle', '.nav-toggle', '.hamburger', '#menu-toggle', '#nav-toggle', '#hamburger', '[data-nav-toggle]', '.mobile-menu-btn', '.menu-btn'],
+    navToggle: ['#menuBtn','.menu-toggle', '.nav-toggle', '.hamburger', '#menu-toggle', '#nav-toggle', '#hamburger', '[data-nav-toggle]', '.mobile-menu-btn', '.menu-btn'],
     navMenu: ['#nav-menu', '#navMenu', '.nav-menu', '.nav-links', '#nav-links', 'nav ul', '.navbar ul', '.main-nav'],
     searchInput: ['#search-input', '#searchInput', '.search-input', 'input[type="search"]', '.search-box input', '#search'],
     searchForm: ['#search-form', '.search-form', 'form[role="search"]'],
