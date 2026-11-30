@@ -38,7 +38,7 @@
   const SEL = {
     header: ['header', '.header', '#header', '.site-header'],
     navToggle: ['#menuBtn','.menu-toggle', '.nav-toggle', '.hamburger', '#menu-toggle', '#nav-toggle', '#hamburger', '[data-nav-toggle]', '.mobile-menu-btn', '.menu-btn'],
-    navMenu: ['#nav-menu', '#navMenu', '.nav-menu', '.nav-links', '#nav-links', 'nav ul', '.navbar ul', '.main-nav'],
+    navMenu: ['#mainNav','#nav-menu', '#navMenu', '.nav-menu', '.nav-links', '#nav-links', 'nav ul', '.navbar ul', '.main-nav'],
     searchInput: ['#search-input', '#searchInput', '.search-input', 'input[type="search"]', '.search-box input', '#search'],
     searchForm: ['#search-form', '.search-form', 'form[role="search"]'],
     searchToggle: ['.search-toggle', '#search-toggle', '.search-btn', '#search-btn'],
