@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KARUJUICE1 – Kenyan News & Entertainment</title>
+<meta name="description" content="KARUJUICE1: Kenyan news, entertainment, education, sports, technology and lifestyle.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23d90429'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="topbar wrap">
+    <span id="today"></span>
+    <span>Nairobi, Kenya</span>
+  </div>
+  <div class="brandbar wrap">
+    <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span class="bars"></span>
+    </button>
+    <a href="#/" class="logo" aria-label="KARUJUICE1 home">KARU<span>JUICE</span>1</a>
+    <button class="icon-btn" id="searchBtn" aria-label="Toggle search">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    </button>
+  </div>
+  <form class="searchbar wrap" id="searchForm" role="search" hidden>
+    <input type="search" id="searchInput" placeholder="Search stories, topics, writers" aria-label="Search articles" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <nav id="mainNav" class="mainnav" aria-label="Main">
+    <div class="wrap">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/cat/News" data-nav="News">News</a>
+      <a href="#/cat/Entertainment" data-nav="Entertainment">Entertainment</a>
+      <a href="#/cat/Education" data-nav="Education">Education</a>
+      <a href="#/cat/Sports" data-nav="Sports">Sports</a>
+      <a href="#/cat/Technology" data-nav="Technology">Technology</a>
+      <a href="#/cat/Lifestyle" data-nav="Lifestyle">Lifestyle</a>
+    </div>
+  </nav>
+  <div class="ticker" aria-label="Breaking news">
+    <span class="ticker-label">Breaking</span>
+    <div class="ticker-track"><div class="ticker-move" id="tickerMove"></div></div>
+  </div>
+</header>
+
+<main id="app" class="wrap" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a href="#/" class="logo logo-light">KARU<span>JUICE</span>1</a>
+      <p>Kenya's stories, told fresh. News, culture, campus life, sport and tech from Nairobi to Mombasa to Kisumu.</p>
+    </div>
+    <div>
+      <h4>Sections</h4>
+      <a href="#/cat/News">News</a><a href="#/cat/Entertainment">Entertainment</a><a href="#/cat/Education">Education</a>
+    </div>
+    <div>
+      <h4>More</h4>
+      <a href="#/cat/Sports">Sports</a><a href="#/cat/Technology">Technology</a><a href="#/cat/Lifestyle">Lifestyle</a>
+    </div>
+    <form id="newsletter" class="newsletter">
+      <h4>Weekly digest</h4>
+      <input type="email" required placeholder="Your email" aria-label="Email address">
+      <button type="submit">Subscribe</button>
+      <small id="nlMsg" role="status"></small>
+    </form>
+  </div>
+  <div class="copy wrap">&copy; <span id="year"></span> KARUJUICE1. Sample stories are for demonstration; replace them with your own reporting.</div>
+</footer>
+<button id="toTop" aria-label="Back to top" hidden>&#8593;</button>
+<script src="script.js"></script>
+</body>
+</html>
