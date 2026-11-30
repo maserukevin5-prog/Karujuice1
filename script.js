@@ -513,17 +513,9 @@ function initNewsletter() {
     safely('dynamic articles', initDynamicArticles);
     safely('search', initSearch);
     safely('ticker', initTicker);
-    safely('back to top', initBackToTop);
+    safely('back to top', initBackToTop);safely('newsletter', initNewsletter);
     safely('footer year', initFooterYear);
-} {
-    safely('mobile nav', initMobileNav);
-    safely('navigation', initNavigation);
-    safely('dynamic articles', initDynamicArticles);
-    safely('search', initSearch);
-    safely('ticker', initTicker);
-    safely('back to top', initBackToTop);
-    safely('footer year', initFooterYear);
-  }
+} 
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', init);
