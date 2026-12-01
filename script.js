@@ -560,7 +560,7 @@ function initNewsletter() {
     safely('search', initSearch);
     safely('ticker', initTicker);
     safely('back to top', initBackToTop);safely('newsletter', initNewsletter);
-    safely('footer year', initFooterYear);
+    safely('footer year', initFooterYear);safely('today date', initTodayDate);
 } 
 
   if (document.readyState === 'loading') {
